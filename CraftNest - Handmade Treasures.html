@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftNest - Handmade Treasures</title>
+  
+<link rel="stylesheet" href="./CraftNest - Handmade Treasures_files/style.css"></head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>CraftNest</h1>
+    <nav>
+      <a href="http://127.0.0.1:5500/index.html#home">Home</a>
+      <a href="http://127.0.0.1:5500/index.html#about">About</a>
+      <a href="http://127.0.0.1:5500/index.html#shop">Shop</a>
+      <a href="http://127.0.0.1:5500/index.html#reviews">Reviews</a>
+      <a href="http://127.0.0.1:5500/index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section fade-in">
+    <h2>Welcome to CraftNest</h2>
+    <p>Where creativity meets craftsmanship — discover handmade treasures!</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section fade-in">
+    <h3>About Us</h3>
+    <p>We bring you the finest handcrafted products from local artisans. Each item tells a story of creativity and love.</p>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="section fade-in">
+    <h3>Our Featured Products</h3>
+    <div class="product-container">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product 1">
+        <h4>epoxy things</h4>
+        <p>RS.00</p>
+        <button class="add-btn" onclick="addToCart(&#39;Wooden Art Frame&#39;, 25)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product 2">
+        <h4>Handmade things</h4>
+        <p>RS.00</p>
+        <button class="add-btn" onclick="addToCart(&#39;Handmade Vase&#39;, 40)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product 3">
+        <h4>Decorative bangle basket</h4>
+        <p>RS.00</p>
+        <button class="add-btn" onclick="addToCart(&#39;Decorative Lamp&#39;, 35)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="section fade-in">
+    <h3>Customer Reviews</h3>
+    <div class="review">
+      <p>“Amazing quality and quick delivery!”</p>
+      <span>- Ayesha</span>
+    </div>
+    <div class="review">
+      <p>“Loved the design, will order again.”</p>
+      <span>- Ali</span>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section fade-in">
+    <h3>Contact Us</h3>
+    <p>Got questions or custom orders? Reach out below!</p>
+    <a href="mailto:craftnest@gmail.com" class="contact-btn">Email Us</a>
+  </section>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <img src="./CraftNest - Handmade Treasures_files/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <!-- Floating Cart -->
+  <div class="cart-float" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+  <!-- Side Cart Panel -->
+  <div id="cart-panel">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: $0</p>
+    <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+    <button onclick="checkout()" class="checkout-btn">Checkout</button>
+  </div>
+
+  <script src="./CraftNest - Handmade Treasures_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+&lt;<!-- WhatsApp Floating Chat Icon -->
+<a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+  💬
+</a>
+<section id="featured">
+  <h2>Featured Products</h2>
+
+  <!-- Search Bar -->
+  <div class="search-container">
+    <input type="text" id="search-box" placeholder="Search products...">
+  </div>
+
+  <div class="product-list" id="product-list">
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product 1">
+      <h3>epoxy clock</h3>
+      <p>RS</p>
+      <button onclick="addToCart(&#39;Wooden Vase&#39;, 25)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product 2">
+      <h3>Decorative things</h3>
+      <p>RS</p>
+      <button onclick="addToCart(&#39;Decorative Lamp&#39;, 40)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product 3">
+      <h3>Handmade Basket</h3>
+      <p>RS</p>
+      <button onclick="addToCart(&#39;Handmade Basket&#39;, 30)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product 4">
+      <h3>epoxy things</h3>
+      <p>RS</p>
+      <button onclick="addToCart(&#39;Clay Pot&#39;, 20)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/150" alt="Product 5">
+      <h3>decorative bangle basket</h3>
+      <p>RS</p>
+      <button onclick="addToCart(&#39;Wall Art&#39;, 35)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+
+
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftNest</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",sans-serif;
+      background:#0d0d0d;color:#f1f1f1;overflow-x:hidden
+    }
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      background:#1a1a1a;padding:15px 25px;position:sticky;top:0;
+      z-index:100;box-shadow:0 2px 5px rgba(0,0,0,0.5)
+    }
+    header h1{color:#00bcd4;font-size:24px}
+    nav{display:flex;gap:15px}
+    nav a{
+      text-decoration:none;color:#f1f1f1;font-weight:600;
+      transition:.3s
+    }
+    nav a:hover{color:#00bcd4}
+    .menu-toggle{display:none;font-size:28px;color:#00bcd4;cursor:pointer}
+    .cart-icon{cursor:pointer;font-size:22px;position:relative}
+    #cart-count{
+      background:#ff1744;color:#fff;border-radius:50%;
+      padding:2px 6px;font-size:12px;position:absolute;top:-8px;right:-10px
+    }
+    section{padding:60px 20px;text-align:center}
+    h2{color:#00e5ff;margin-bottom:20px}
+    .search-container{margin:30px auto}
+    #search-box{
+      width:60%;padding:12px 18px;border-radius:50px;
+      border:2px solid #00bcd4;background:#1c1c1c;color:#fff;
+      font-size:16px;outline:none;transition:.4s
+    }
+    #search-box:focus{
+      border-color:#00e5ff;box-shadow:0 0 15px rgba(0,188,212,.6)
+    }
+    .product-list{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;margin-top:30px;justify-items:center
+    }
+    .product{
+      background:#1a1a1a;border-radius:15px;padding:20px;width:250px;
+      transition:.3s
+    }
+    .product img{width:100%;border-radius:10px}
+    .product:hover{transform:scale(1.05);box-shadow:0 0 20px rgba(0,188,212,.5)}
+    .add-to-cart{
+      background:#00bcd4;color:#fff;border:none;border-radius:8px;
+      padding:10px 15px;cursor:pointer;font-weight:600;margin-top:10px;
+      transition:.3s
+    }
+    .add-to-cart:hover{background:#0097a7}
+    footer{
+      background:#111;text-align:center;padding:20px;color:#ccc;font-size:14px
+    }
+    /* Cart panel */
+    #cart-panel{
+      position:fixed;right:-300px;top:0;width:280px;height:100%;
+      background:#1a1a1a;box-shadow:-2px 0 10px rgba(0,0,0,.5);
+      transition:.4s;padding:20px;overflow-y:auto;z-index:200
+    }
+    #cart-panel.active{right:0}
+    #cart-panel h3{text-align:center;color:#00e5ff;margin-bottom:15px}
+    #cart-items{list-style:none}
+    #cart-items li{
+      background:#2a2a2a;margin:8px 0;padding:8px 10px;border-radius:8px;
+      display:flex;justify-content:space-between;align-items:center
+    }
+    .remove-btn{
+      background:red;color:#fff;border:none;border-radius:5px;
+      padding:2px 6px;font-size:12px;cursor:pointer
+    }
+    .checkout-btn,.clear-btn{
+      width:100%;padding:10px;border:none;border-radius:5px;
+      margin-top:10px;cursor:pointer;font-weight:600
+    }
+    .checkout-btn{background:#00bcd4;color:#fff}
+    .checkout-btn:hover{background:#0097a7}
+    .clear-btn{background:#ff1744;color:#fff}
+    .clear-btn:hover{background:#d50000}
+    /* WhatsApp */
+    .whatsapp-float{
+      position:fixed;bottom:20px;right:20px;width:55px;height:55px;
+      background:#25d366;color:#fff;border-radius:50%;text-align:center;
+      font-size:28px;line-height:55px;text-decoration:none;
+      box-shadow:0 2px 10px rgba(0,0,0,.3);z-index:300
+    }
+    .whatsapp-float:hover{background:#20b858}
+    /* Responsive */
+    @media(max-width:768px){
+      nav{
+        display:none;flex-direction:column;position:absolute;
+        top:60px;right:0;background:#1a1a1a;width:100%;text-align:center
+      }
+     
+
+  
+
+  
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftNest</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",sans-serif;
+      background:#0d0d0d;color:#f1f1f1;overflow-x:hidden
+    }
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      background:#1a1a1a;padding:15px 25px;position:sticky;top:0;
+      z-index:100;box-shadow:0 2px 5px rgba(0,0,0,0.5)
+    }
+    header h1{color:#00bcd4;font-size:24px}
+    nav{display:flex;gap:15px}
+    nav a{
+      text-decoration:none;color:#f1f1f1;font-weight:600;
+      transition:.3s
+    }
+    nav a:hover{color:#00bcd4}
+    .menu-toggle{display:none;font-size:28px;color:#00bcd4;cursor:pointer}
+    .cart-icon{cursor:pointer;font-size:22px;position:relative}
+    #cart-count{
+      background:#ff1744;color:#fff;border-radius:50%;
+      padding:2px 6px;font-size:12px;position:absolute;top:-8px;right:-10px
+    }
+    section{padding:60px 20px;text-align:center}
+    h2{color:#00e5ff;margin-bottom:20px}
+    .search-container{margin:30px auto}
+    #search-box{
+      width:60%;padding:12px 18px;border-radius:50px;
+      border:2px solid #00bcd4;background:#1c1c1c;color:#fff;
+      font-size:16px;outline:none;transition:.4s
+    }
+    #search-box:focus{
+      border-color:#00e5ff;box-shadow:0 0 15px rgba(0,188,212,.6)
+    }
+    .product-list{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;margin-top:30px;justify-items:center
+    }
+    .product{
+      background:#1a1a1a;border-radius:15px;padding:20px;width:250px;
+      transition:.3s
+    }
+    .product img{width:100%;border-radius:10px}
+    .product:hover{transform:scale(1.05);box-shadow:0 0 20px rgba(0,188,212,.5)}
+    .add-to-cart{
+      background:#00bcd4;color:#fff;border:none;border-radius:8px;
+      padding:10px 15px;cursor:pointer;font-weight:600;margin-top:10px;
+      transition:.3s
+    }
+    .add-to-cart:hover{background:#0097a7}
+    footer{
+      background:#111;text-align:center;padding:20px;color:#ccc;font-size:14px
+    }
+    /* Cart panel */
+    #cart-panel{
+      position:fixed;right:-300px;top:0;width:280px;height:100%;
+      background:#1a1a1a;box-shadow:-2px 0 10px rgba(0,0,0,.5);
+      transition:.4s;padding:20px;overflow-y:auto;z-index:200
+    }
+    #cart-panel.active{right:0}
+    #cart-panel h3{text-align:center;color:#00e5ff;margin-bottom:15px}
+    #cart-items{list-style:none}
+    #cart-items li{
+      background:#2a2a2a;margin:8px 0;padding:8px 10px;border-radius:8px;
+      display:flex;justify-content:space-between;align-items:center
+    }
+    .remove-btn{
+      background:red;color:#fff;border:none;border-radius:5px;
+      padding:2px 6px;font-size:12px;cursor:pointer
+    }
+    .checkout-btn,.clear-btn{
+      width:100%;padding:10px;border:none;border-radius:5px;
+      margin-top:10px;cursor:pointer;font-weight:600
+    }
+    .checkout-btn{background:#00bcd4;color:#fff}
+    .checkout-btn:hover{background:#0097a7}
+    .clear-btn{background:#ff1744;color:#fff}
+    .clear-btn:hover{background:#d50000}
+    /* WhatsApp */
+    .whatsapp-float{
+      position:fixed;bottom:20px;right:20px;width:55px;height:55px;
+      background:#25d366;color:#fff;border-radius:50%;text-align:center;
+      font-size:28px;line-height:55px;text-decoration:none;
+      box-shadow:0 2px 10px rgba(0,0,0,.3);z-index:300
+    }
+    .whatsapp-float:hover{background:#20b858}
+    /* Responsive */
+    @media(max-width:768px){
+      nav{
+        display:none;flex-direction:column;position:absolute;
+        top:60px;right:0;background:#1a1a1a;width:100%;text-align:center
+      }
+      nav.show{display:flex}
+      
+{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",sans-serif;
+      background:#0d0d0d;color:#f1f1f1;overflow-x:hidden
+    }
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      background:#1a1a1a;padding:15px 25px;position:sticky;top:0;
+      z-index:100;box-shadow:0 2px 5px rgba(0,0,0,0.5)
+    }
+    header h1{color:#00bcd4;font-size:24px}
+    nav{display:flex;gap:15px}
+    nav a{
+      text-decoration:none;color:#f1f1f1;font-weight:600;
+      transition:.3s
+    }
+    nav a:hover{color:#00bcd4}
+    .menu-toggle{display:none;font-size:28px;color:#00bcd4;cursor:pointer}
+    .cart-icon{cursor:pointer;font-size:22px;position:relative}
+    #cart-count{
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At CraftNest, we believe in creativity and tradition. Each product is designed by skilled artisans who put passion into every detail.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 Email: info@craftnest.com</p>
+    <p>📞 Phone: +92 300 1234567</p>
+  </section>
+
+  <footer>
+    <p>© 2025 CraftNest. All rights reserved.</p>
+  </footer>
+
+  <div id="cart-panel">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: $0</p>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+    <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+  </div>
+
+  <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">💬</a>
+
+  <script>
+    const navLinks=document.getElementById('nav-links');
+    function toggleMenu(){navLinks.classList.toggle('show');}
+
+    let cart=[],total=0;
+    function addToCart(product,price){
+      cart.push({product,price});total+=price;updateCart();
+    }
+    function updateCart(){
+      const items=document.getElementById('cart-items');
+      const totalText=document.getElementById('cart-total');
+      const count=document.getElementById('cart-count');
+      items.innerHTML="";
+      cart.forEach((item,i)=>{
+        const li=document.createElement('li');
+        li.innerHTML=`${item.product} - $${item.price}
+          <button class="remove-btn" onclick="removeItem(${i})">x</button>`;
+        items.appendChild(li);
+      });
+      count.textContent=cart.length;
+      totalText.textContent="Total: $"+total;
+    }
+    function removeItem(i){
+      total-=cart[i].price;cart.splice(i,1);updateCart();
+    }
+    function toggleCart(){
+      document.getElementById('cart-panel').classList.toggle('active');
+    }
+    function clearCart(){cart=[];total=0;updateCart();}
+    function checkout(){
+      if(!cart.length)return alert("Your cart is empty!");
+      alert("Thank you for shopping with CraftNest! Total: $"+total);
+      clearCart();
+    }
+  </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
+  </footer>
+<footer>
+    <p>© 2025 CraftNest. All rights reserved.</p>
+  </footer>
+  <header>
+  <h1>CraftNest</h1>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="nav-links">
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="menu-toggle" id="menu-btn" onclick="toggleMenu()">☰</div>
+<div class="menu-toggle" id="menu-btn" onclick="toggleMenu()">
+  <svg id="hamburger" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00bcd4" stroke-width="3" stroke-linecap="round">
+    <line x1="3" y1="6" x2="21" y2="6"/>
+    <line x1="3" y1="12" x2="21" y2="12"/>
+    <line x1="3" y1="18" x2="21" y2="18"/>
+  </svg>
+</div>
+<div class="menu-toggle" id="menu-btn" onclick="toggleMenu()">☰</div>
+<div class="product-card">
+   <img src="product1.jpg" alt="">
+   <h3>Product Title</h3>
+   <p>$19.99</p>
+</div>
+<div class="product-card">
+   <img src="product1.jpg" alt="">
+   <h3>Product Title</h3>
+   <p>$19.99</p>
+
+   <div class="rating">★★★★★</div>
+</div>
+<div class="rating">★★★★☆</div>
+<div class="rating">★★★★★</div>
+<!-- Newsletter signup -->
+<form id="newsletterForm">
+  <input type="email" id="newsEmail" placeholder="Enter your email" required />
+  <button type="submit">Subscribe</button>
+  <p id="newsStatus" style="color:#00bcd4"></p>
+</form>
+
+<!-- EmailJS (put before <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					par</style></body></html>
